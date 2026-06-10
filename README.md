@@ -1,58 +1,71 @@
 <div align="center">
 
-<!-- Dynamic typing header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Vikas+Chaudhary;.NET+Full+Stack+Developer;5%2B+Years+of+Building+Scalable+Apps;Clean+Code+%7C+Secure+APIs+%7C+Real+Impact)](https://git.io/typing-svg)
-
-<img src="https://komarev.com/ghpvc/?username=vikasChaudhary212&label=Profile+Views&color=0ea5e9&style=flat" alt="Profile Views" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Vikas%20Chaudhary&fontSize=50&fontColor=60a5fa&fontAlignY=38&desc=.NET%20Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20API%20Specialist&descAlignY=60&descColor=bfdbfe" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🌟 About Me
 
-```csharp
-var vikas = new Developer
-{
-    Name        = "Vikas Chaudhary",
-    Location    = "Navi Mumbai, Maharashtra 🇮🇳",
-    Role        = ".NET Full Stack Developer",
-    Experience  = "5+ Years",
-    Focus       = new[] { "Scalable APIs", "Secure Payments", "Clean Architecture" },
-    CurrentWork = "Senior Software Engineer @ NSEIT Limited",
-    Education   = "BSc IT — Mumbai University"
-};
-```
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-I build **secure, high-performance web applications** with a strong backend focus — from payment gateway integrations (Razorpay, UPI) and OAuth 2.0/JWT auth flows, to OEM API integrations in the insurance domain. I care deeply about clean architecture, code maintainability, and shipping software that *actually works in production*.
+**.NET Full Stack Developer** with **5+ years** of experience building secure, scalable web applications — from complex payment integrations to high-availability insurance portals.
 
----
+I specialise in **C#, ASP.NET Core, Web API**, and **SQL Server** — with a strong focus on clean architecture, performance optimization, and production reliability.
 
-## 🏢 Experience Snapshot
+<br/>
 
-| Period | Role | Company |
-|--------|------|---------|
-| Jul 2023 – Jun 2026 | Senior Software Engineer | NSEIT Limited, Mumbai |
-| Sep 2021 – Jun 2023 | Junior Software Developer | Reedos Software Solutions |
-| Apr 2021 – Aug 2021 | Intern Software Engineer | SPPS System Pvt. Ltd. |
-| Dec 2019 – Jan 2021 | Trainee | Squad Infotech Pvt. Ltd. |
+🔭 &nbsp; **Currently working on** — Insurance portal systems & payment API integrations  
+🏢 &nbsp; **Current role** — Senior Software Engineer @ NSEIT Limited, Mumbai  
+⚡ &nbsp; **Core strength** — Secure backend systems, OAuth 2.0/JWT, payment gateways  
+💬 &nbsp; **Ask me about** — ASP.NET Core, Web API, SQL Server, Razorpay/UPI integration  
+📍 &nbsp; **Location** — Navi Mumbai, Maharashtra, India  
+
+<br/>
 
 ---
 
-## 🚀 Key Achievements
+## 🧠 What I Do
 
-- 🔐 **Integrated OAuth 2.0 + JWT** for token-based auth securing Razorpay & UPI payment endpoints on a high-volume insurance portal (Reliance General Insurance)
-- ⚡ **30% performance boost** via SQL Server caching layer — fewer DB round-trips, faster peak-load response
-- 🔄 **Migrated 6 WebAPI projects** from ASP.NET MVC → .NET 7, maintaining clean coding standards throughout
-- 🛠️ **40% efficiency improvement** through backend refactoring and ASP.NET Core migration
-- ✅ **98% production issue resolution rate** across multiple client projects (P1/P2 incident handling)
-- 📉 **35% downtime reduction** through proactive RCA and DevOps coordination
+- 🔐 Build **secure REST APIs** with OAuth 2.0, JWT, and token-based auth flows
+- 💳 Develop **payment workflows** — Razorpay, UPI, high-volume transaction processing
+- 🏗️ Design **N-Tier & Microservices architecture** with clean, maintainable code
+- ⚙️ Write **optimized SQL** — stored procedures, caching layers, DDL/DML operations
+- 🔄 Lead **legacy migrations** — ASP.NET MVC → ASP.NET Core / .NET 7
+- 🚨 Handle **P1/P2 production incidents** with RCA and 98% resolution rate
 
 ---
 
-## 🛠️ Tech Stack
+## 🧩 Core Expertise
 
-### Backend & Frameworks
+**🔧 Backend & API Development**
+- C#, ASP.NET Core, ASP.NET MVC, Web API, WCF
+- OAuth 2.0 + JWT Authentication & Authorization
+- Razorpay & UPI Payment Gateway Integration
+- OEM API Integration (Toyota, Kia, MG & others)
+- ADO.NET, Entity Framework Core, Dapper
+
+**🗄️ Database & Reporting**
+- SQL Server — Stored Procedures, Functions, DDL/DML
+- SQL Server Caching Layer & Query Optimization
+- SSRS & RDLC Report Generation
+
+**🌐 Frontend**
+- JavaScript, jQuery, Ajax
+- React.js, Angular
+- HTML5, CSS3, Bootstrap, Blazor WebAssembly
+
+**☁️ DevOps & Tools**
+- Azure DevOps, Git & GitHub, IIS Deployment
+- Visual Studio 2022, Postman, SSMS
+
+---
+
+## 💻 Tech Stack
+
+**🔧 Microsoft & Backend**
+
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -60,45 +73,62 @@ I build **secure, high-performance web applications** with a strong backend focu
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![WCF](https://img.shields.io/badge/WCF-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
-### Frontend & Scripting
+**🌐 Frontend**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Database & Reporting
+**🗄️ Database & Reporting**
+
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge&logo=microsoft&logoColor=white)
 ![RDLC](https://img.shields.io/badge/RDLC_Reports-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
-### Tools & DevOps
+**☁️ DevOps & Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio_2022-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
-### Architecture Patterns
-![Microservices](https://img.shields.io/badge/Microservices-0EA5E9?style=for-the-badge)
-![MVC](https://img.shields.io/badge/MVC_Pattern-512BD4?style=for-the-badge)
-![N-Tier](https://img.shields.io/badge/N--Tier_Architecture-6366F1?style=for-the-badge)
+---
+
+## 🏆 Key Achievements
+
+```
+🔐  Secured high-volume payment endpoints (Razorpay + UPI) with OAuth 2.0 / JWT
+⚡  30% performance boost via SQL Server caching layer
+🔄  Migrated 6 WebAPI projects from MVC → .NET 7 with zero regression
+🚀  40% efficiency improvement through ASP.NET Core refactoring
+✅  98% production issue resolution rate across all client projects
+📉  35% downtime reduction via proactive RCA & DevOps coordination
+```
 
 ---
 
-## 📌 Featured Domain Work
+## 📌 Featured Work
 
-### 🏦 IRPAS – Reliance General Insurance Portal
-> *Consultant System Analyst @ NSEIT Limited*
+### 🏦 IRPAS — Reliance General Insurance Portal
+> *Senior Software Engineer @ NSEIT Limited | Airoli, Mumbai*
 
-A multi-vertical insurance portal (Motor · Health · Travel) handling high-volume daily policy transactions.
+Multi-vertical insurance platform (Motor · Health · Travel) processing high-volume daily policy transactions.
 
-- Built **Razorpay + UPI payment workflows** secured with OAuth 2.0 / JWT
-- Integrated **OEM APIs** for Toyota, Kia, MG, and more for premium calculation
-- Implemented **OTP-based popup auth** to reduce fraud and improve conversion
-- Managed **P1/P2 production incidents** with RCA and DevOps coordination
+| Area | What I Built |
+|------|-------------|
+| 🔐 Auth | OAuth 2.0 + JWT securing all payment endpoints |
+| 💳 Payments | Razorpay & UPI workflows with scalable transaction processing |
+| 🚗 OEM APIs | Toyota, Kia, MG integrations for premium calculation |
+| 📊 Database | SQL caching layer — 30% faster peak-load response |
+| 🛡️ Fraud Prevention | OTP-based popup auth for customer validation |
+| 🚨 Production | P1/P2 handling, RCA, 98% resolution rate |
 
 ---
 
@@ -106,26 +136,26 @@ A multi-vertical insurance portal (Motor · Health · Travel) handling high-volu
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+![](https://github-readme-stats.vercel.app/api?username=mr-vikas-chaudhary&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=mr-vikas-chaudhary&theme=tokyonight&hide_border=true)
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=mr-vikas-chaudhary&theme=tokyonight&hide_border=true&layout=compact)
 
 </div>
 
 ---
 
-## 🤝 Connect with Me
+## 🌐 Connect With Me
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Vikas.chaudhary212@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikas-chaudhary-68b32627b)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mr-vikas-chaudhary)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Vikas.chaudhary212@gmail.com)
 [![Phone](https://img.shields.io/badge/+91_9768562145-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919768562145)
 
 </div>
@@ -133,5 +163,7 @@ A multi-vertical insurance portal (Motor · Health · Travel) handling high-volu
 ---
 
 <div align="center">
-  <i>"Clean code, secure systems, and software that survives production — that's the goal."</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+
 </div>
