@@ -17,7 +17,7 @@ I specialise in **C#, ASP.NET Core, Web API**, and **SQL Server** — with a str
 <br/>
 
 🔭 &nbsp; **Currently working on** — Insurance portal systems & payment API integrations  
-🏢 &nbsp; **Current role** — Senior Software Engineer @ NSEIT Limited, Mumbai  
+🏢 &nbsp; **Current role** — Consultant – System Analyst @ NuSummit Technologies, Mumbai  
 ⚡ &nbsp; **Core strength** — Secure backend systems, OAuth 2.0/JWT, payment gateways  
 💬 &nbsp; **Ask me about** — ASP.NET Core, Web API, SQL Server, Razorpay/UPI integration  
 📍 &nbsp; **Location** — Navi Mumbai, Maharashtra, India  
@@ -40,7 +40,7 @@ I specialise in **C#, ASP.NET Core, Web API**, and **SQL Server** — with a str
 ## 🧩 Core Expertise
 
 **🔧 Backend & API Development**
-- C#, ASP.NET Core, ASP.NET MVC, Web API, WCF
+- C#, ASP.NET Core, ASP.NET MVC, Web API
 - OAuth 2.0 + JWT Authentication & Authorization
 - Razorpay & UPI Payment Gateway Integration
 - OEM API Integration (Toyota, Kia, MG & others)
@@ -71,7 +71,6 @@ I specialise in **C#, ASP.NET Core, Web API**, and **SQL Server** — with a str
 ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Web API](https://img.shields.io/badge/Web_API-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![WCF](https://img.shields.io/badge/WCF-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 **🌐 Frontend**
 
@@ -117,7 +116,7 @@ I specialise in **C#, ASP.NET Core, Web API**, and **SQL Server** — with a str
 ## 📌 Featured Work
 
 ### 🏦 IRPAS — Reliance General Insurance Portal
-> *Senior Software Engineer @ NSEIT Limited | Airoli, Mumbai*
+> *Consultant – System Analyst @ NuSummit Technologies · Associate System Analyst @ NSEIT Limited | Airoli, Mumbai*
 
 Multi-vertical insurance platform (Motor · Health · Travel) processing high-volume daily policy transactions.
 
@@ -129,6 +128,20 @@ Multi-vertical insurance platform (Motor · Health · Travel) processing high-vo
 | 📊 Database | SQL caching layer — 30% faster peak-load response |
 | 🛡️ Fraud Prevention | OTP-based popup auth for customer validation |
 | 🚨 Production | P1/P2 handling, RCA, 98% resolution rate |
+
+---
+
+### 🌐 Smartzone — Web Application
+> *Consultant – System Analyst @ NuSummit Technologies · Associate System Analyst @ NSEIT Limited | Mumbai*
+
+Insurance web application focused on quote generation, enhancements and production support for Reliance General Insurance.
+
+| Area | What I Built |
+|------|-------------|
+| 🧾 Quote Generation | Worked on the Quote Generation module for insurance applications |
+| 🌐 Web Application | Developed and enhanced functionality using C# and ASP.NET Core |
+| 📊 Database | SQL Server changes and business logic based on client requirements |
+| 🚨 Production | Change requests, enhancements, bug fixes and production support |
 
 ---
 
